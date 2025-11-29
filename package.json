@@ -1,0 +1,26 @@
+{
+  "name": "scratchpad",
+  "version": "1.0.0",
+  "description": "Simple server to live-view single file web components",
+  "license": "MIT",
+  "author": "github.com/okmanideep",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "pad": "./src/cli.js"
+  },
+  "dependencies": {
+    "@11ty/webc": "^0.11.4",
+    "commander": "^14.0.2",
+    "env-paths": "^3.0.0",
+    "express": "^5.1.0",
+    "find-process": "^2.0.0",
+    "node-fetch": "^3.3.2",
+    "open": "^11.0.0",
+    "prompt": "^1.3.0",
+    "ws": "^8.18.3"
+  }
+}
